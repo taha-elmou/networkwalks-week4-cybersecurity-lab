@@ -66,7 +66,7 @@ This assessment was performed exclusively against the authorised lab target list
 
 **Result:** Directory listing was enabled on `/staff/`, exposing `login.php` and the internal directory structure to any unauthenticated visitor. This is a configuration weakness that increases the attack surface by revealing file names and application structure that should not be publicly visible.
 
-![M3 - Directory Listing Exposure](evidence/5.png)
+![M3 - Directory Listing Exposure](evidence/6.png)
 
 ## 4. Findings Summary
 
